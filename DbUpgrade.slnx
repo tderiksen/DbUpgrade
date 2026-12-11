@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="DbUpgrade.Core/DbUpgrade.Core.csproj" />
+  <Project Path="DbUpgrade.Polaris/DbUpgrade.Polaris.csproj" Id="1d709245-82d5-4076-9b64-3076d29ef586" />
+  <Project Path="DbUpgrade.Runner/DbUpgrade.Runner.csproj" />
+  <Project Path="DbUpgrade.Tests/DbUpgrade.Tests.csproj" />
+</Solution>

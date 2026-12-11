@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<changeSet version="26.4">
+	<addLookupTableEntry>
+		<LookupTable>
+			<TableName>TestTabel</TableName>
+			<LookupTableValidityPeriod>
+				<StartDate>2000-01-01</StartDate>
+				<EndDate>2025-12-31</EndDate>
+				<LookupTableEntrys>
+					<LookupTableEntry>
+						<Key1>TestNy</Key1>
+						<Value>10</Value>
+					</LookupTableEntry>
+				</LookupTableEntrys>
+			</LookupTableValidityPeriod>
+		</LookupTable>
+	</addLookupTableEntry>
+	<addLookupTableEntry>
+		<LookupTable>
+			<TableName>TestTabel</TableName>
+			<LookupTableValidityPeriod>
+				<StartDate>2000-01-01</StartDate>
+				<EndDate>2026-01-01</EndDate>
+				<LookupTableEntrys>
+					<LookupTableEntry>
+						<Key1>TestNy</Key1>
+						<Value>10</Value>
+					</LookupTableEntry>
+				</LookupTableEntrys>
+			</LookupTableValidityPeriod>
+		</LookupTable>
+	</addLookupTableEntry>
+</changeSet>

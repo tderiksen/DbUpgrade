@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.15" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="4.5.1" />
+    <PackageReference Include="MSTest.TestFramework" Version="4.5.1" />
+	<None Include="Build_Missing_TableName_XmlChangeSet_To_Get_Exception.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Build_Missing_Value_XmlChangeSet_To_Get_Exception.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Build_XmlChangeSet_And_Validate.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Add_Lookup_Table_Entry_With_Offsetting_Period.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Try_Adding_Lookup_Table_With_Existing_Key_And_Validate_No_Changes.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Try_Apply_Same_ChangeSet_Twice_And_Validate_Change_Only_Applied_Once.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Try_And_Apply_Same_Lookup_Table_Entrance_Twice_With_OffSetting_Periods_And_Validate_Change_Only_Applied_Once.xml" CopyToOutputDirectory="PreserveNewest" />
+	<None Include="Execute_MarkFinished_Throws_Rolls_Back_Change_And_Log.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DbUpgrade.Core\DbUpgrade.Core.csproj" />
+    <ProjectReference Include="..\DbUpgrade.Polaris\DbUpgrade.Polaris.csproj" />
+  </ItemGroup>
+
+</Project>

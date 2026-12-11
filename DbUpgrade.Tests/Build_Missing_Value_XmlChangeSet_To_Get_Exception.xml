@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<changeSet version="26.4">
+	<addLookupTableEntry>
+		<LookupTable>
+			<TableName>TestTabelEt</TableName>
+			<LookupTableValidityPeriod>
+				<StartDate>2023-01-01</StartDate>
+				<EndDate>2027-01-01</EndDate>
+				<LookupTableEntrys>
+					<LookupTableEntry>
+						<Key1>Test</Key1>
+						<ContinuousKey2>3</ContinuousKey2>
+					</LookupTableEntry>
+				</LookupTableEntrys>
+			</LookupTableValidityPeriod>
+		</LookupTable>
+	</addLookupTableEntry>
+</changeSet>

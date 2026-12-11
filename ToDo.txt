@@ -1,0 +1,27 @@
+Forbedringer:
+1. Hvis man prøver at tilføje et felt til database og et felt med samme navne allerede findes / er blevet logget så kommer der bare en log advarsel men changesetet bliver stadig applied. 
+   Man kunne overveje om man skulle tjek om indholdet af felterne var ens og hvis ikke så give en exception så man kan nå at rette det inden changesetet bliver applied.
+2. Gøre så man kan overStyre appSettings
+3. Lave test.
+4. Gå væk fra rå sql kommandoer og over til en entityFramework setup hvor vi nemmere kan validere det der kommer ind.
+Kigge på de klasser som polaris bruger til at læse xml'er og kopiere dem over i mit projekt.
+5. Måske klasser der rør binders er for generel.
+
+5. Færdiggøre AddLokupTableEntry. Tjekke op på at vi har alle ting fra Polaris klasserne med.
+6. LookupTableValidityPeriod bruger ForeverStart = 2000, foreverEnd = 3000. Det burde vi også bruge.
+7. EF.core model gør at vi skal rette i IDatabaseRead og IDatabaseWriter.
+8. Slette AddValeurBinderField og AddNonValeurBinderField (eller udkommentar dem).
+9. Rette IChangeLog
+10. SKrive og spørge Roland om et relevant eksempel på en IDatabaseChange klasse jeg kan lave.
+11.Skrive tests.
+
+
+LookupTableValidityPeriod, LookuptableVersion, Lookuptable = Order, CreationTransaction, burde vi tage det med ind.
+Burde man lave en nye version af tabellen hver gang man tilføjer en entries? JA
+Lookuptable skal ikke have ny linje, men lookuptableversion skal have en ny række, 
+med samme tableid men nyt creationtranscationID + id som så også danner en ny
+LookuptableValidityPeriod som har ny versionId og ID og nye lookuptablenetries med nyt id.
+
+
+Lave en der tester hvis markStarted fejler, men apply / markfinished fejler og at transaction i commites.
+Vi burde lave noget validering ifht om tabellens keys angivet i xml svarer til dem i databasen.
